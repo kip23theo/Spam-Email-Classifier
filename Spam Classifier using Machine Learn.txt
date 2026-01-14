@@ -1,0 +1,97 @@
+Spam Classifier using Machine Learning
+
+
+Project Overview
+
+This project is a Spam Classifier that identifies whether an SMS message is Spam or Ham (Not Spam) using Machine Learning and Natural Language Processing (NLP) techniques.
+
+The project is designed as a beginner-friendly AI/ML internship project implemented using Python and Scikit-learn.
+
+
+
+Objective
+
+To build a machine learning model that can automatically classify SMS messages as spam or not spam with high accuracy.
+
+
+
+Technologies Used
+
+Python
+
+Pandas
+
+Scikit-learn
+
+NLTK
+
+
+Dataset
+
+Source: Kaggle – SMS Spam Collection Dataset
+
+Total Messages: 5,574
+
+Classes:
+
+spam
+
+ham
+
+
+Methodology
+
+Load the dataset from a CSV file
+
+Perform text preprocessing (lowercasing, punctuation removal, stopword removal)
+
+Convert text data into numerical features using TF-IDF Vectorization
+
+Split the dataset into training and testing sets
+
+Train a Naive Bayes classifier
+
+Evaluate the model using accuracy
+
+Test the model using custom SMS messages
+
+
+Project Structure
+spam_project/
+│
+├── spam.csv
+├── spam_classifier.py
+└── README.md
+
+
+Example Predictions
+
+Message	Prediction
+
+Win a free iPhone now    	SPAM
+Hey, are we meeting today?	HAM
+
+
+
+Results
+
+Achieved approximately 97% accuracy
+
+Efficient and fast text classification
+
+Performs well on unseen SMS messages
+
+
+
+Future Enhancements
+
+Develop a web application using Streamlit or Flask
+
+Save and reuse the trained model
+
+Implement deep learning models (LSTM, RNN)
+
+Extend the project to email spam detection
+
+
+
